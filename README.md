@@ -13,7 +13,7 @@
 
 
 
-- 🌱 I’m currently learning **MERN**
+- 🌱 I’m currently learning **MEAN**
 
 - 👨‍💻 All of my projects are available at [My Repositories](https://github.com/Muhammed-Yasin-git?tab=repositories)
 
